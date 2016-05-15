@@ -10,7 +10,7 @@ Double click the file to Import it to VirtualBox
 Add USB filter in Virtualbox so that your virtual machine picks up your phone. Click settings, USB then the icon with the + and select your phone.  
 
 Start the virtual machine. Now come the cmd commands. (The password for viki is viki)  
-In the Virtual machine.  
+Now we will continue in the VM.  
 ## Java http://tecadmin.net/install-oracle-java-8-jdk-8-ubuntu-via-ppa/
 > sudo add-apt-repository ppa:webupd8team/java  
 > sudo apt-get update  
