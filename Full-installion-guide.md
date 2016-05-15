@@ -42,7 +42,7 @@ File -> settings -> build,execution ->build tools-> gradle -> use default
 Next get the right Sdk platforms and tools:  
 Tools -> Android -> select Android 4.0.3(15) and Android 2.3.3(10) -> ok  
 
-When it has finished reopen sdk managaer and press Launch Standalone SDK manager  
+When it has finished reopen sdk manager and press Launch Standalone SDK manager  
 Select 21.1.2 and deselect everything else, everything else is just spam. You can update google repository if you want.  
 Good, you can minimize Studio for now and open command line.  
 
