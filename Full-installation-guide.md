@@ -4,7 +4,7 @@ Full installation takes 16 GB (Ubuntu + Studio + SDK etc)
 
 ## VM  
 Download Oracle VirtualBox https://www.virtualbox.org/  
-Also download extentions!  
+Also download extensions!  
 Download Ros64 http://nootrix.com/downloads/#RosVM  
 Double click the file to Import it to VirtualBox  
 Add USB filter in Virtualbox so that your virtual machine picks up your phone. Click settings, USB then the icon with the + and select your phone.  
