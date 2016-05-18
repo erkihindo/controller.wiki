@@ -19,3 +19,7 @@ Here are all the messages you can receive currently: [listener messages]()
 ## publishers
 Here you can define as many publishers as you wish. You can also define what topic the publish to(`-topic:`), what is it's message type(`msg_type:`) and with what data you wish to fill it.  
 Firstly here are the currently added message types which can be sent: [types]()
+The `data:` command defines what kind of information you want to send. If you look at my build then I have written 4 different things. I take those attributes and apply them in order to the Cmd message type:  
+leftJSdistance -> absSpeed
+leftJSangle -> radAngle etc.  
+For most data types, it's pretty easy because they only have 1 field. So you can choose one out of all these: [data from all inputs] ()
