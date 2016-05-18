@@ -15,3 +15,7 @@ Here are all the object names and what you can do with them: [inputs](https://gi
 You can define 1 listener, because you need to bind it to a RosTextView and I've created only one currently. If you want and you can, of course you can add more.  
 Because it needs a RosTextView, it can be given the xy command to move the text box.   
 Here are all the messages you can receive currently: [listener messages]()
+
+## publishers
+Here you can define as many publishers as you wish. You can also define what topic the publish to(`-topic:`), what is it's message type(`msg_type:`) and with what data you wish to fill it.  
+Firstly here are the currently added message types which can be sent: [types]()
