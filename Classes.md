@@ -1,5 +1,5 @@
 Here are all the [classes](https://github.com/erkihindo/controller/tree/master/src/main/java/com/github/ros_java/android_ROS/controller).
-* Controller [info](https://github.com/erkihindo/controller/wiki)
+* Controller [info](https://github.com/erkihindo/controller/wiki/Controller.java)
 * GuiReader [info](https://github.com/erkihindo/controller/wiki/GuiReader.java)
 * ViewManager [info](https://github.com/erkihindo/controller/wiki/ViewManager.java)
 * InputManager [info](https://github.com/erkihindo/controller/wiki/InputManager.java)
