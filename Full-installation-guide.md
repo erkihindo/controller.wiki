@@ -93,3 +93,4 @@ It won`t close the current project so find the right window.
 Open Controller project in navigation, it will index it first.  
 Change what you want, if you want and then press the green arrow to install it to your phone.  
 Cheers!
+
