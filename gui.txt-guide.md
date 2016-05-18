@@ -13,5 +13,5 @@ Here are all the object names and what you can do with them: [inputs](https://gi
 
 ## listener  
 You can define 1 listener, because you need to bind it to a RosTextView and I've created only one currently. If you want and you can, of course you can add more.  
-Because it needs a RosTextView, it can be given the xy command to move the text box.
+Because it needs a RosTextView, it can be given the xy command to move the text box.   
 Here are all the messages you can receive currently: [listener messages]()
