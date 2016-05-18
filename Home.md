@@ -4,3 +4,7 @@ This is an app, which controlles a robot using WiFi and ROS.
 This app was started, using this [ROS tutorial ](http://wiki.ros.org/android/Tutorials/indigo/Installation%20-%20ROS%20Development%20Environment).  
 
 If you want to develop something using my app, then do the [Full install guide](https://github.com/erkihindo/controller/wiki/Full-installion-guide)
+
+## How it works  
+On opening it searches the phone's SD-card for a settings file named `gui.txt`. This file holds the info about what to show, where to show it and what the Publishers and Listeners do.  
+If it can`t find it on the SD-card then it opens one, which is here in the res/[raw folder](https://github.com/erkihindo/controller/blob/master/src/main/res/raw/gui.txt)
