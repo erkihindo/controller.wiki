@@ -9,4 +9,4 @@ The primary line comes first -> for example, for inputs its `-type:`. Then come 
 
 ## inputs  
 Here are all the objects that you want to show on your controller, where they are, how big they are, and (for a few) what is their range.
-Here are all the object names and what you can do with them: [inputs]().
+Here are all the object names and what you can do with them: [inputs](https://github.com/erkihindo/controller/wiki/inputs).
