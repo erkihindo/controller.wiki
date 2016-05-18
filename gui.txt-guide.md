@@ -9,4 +9,8 @@ The primary line comes first -> for example, for inputs its `-type:`. Then come 
 
 ## inputs  
 Here are all the objects that you want to show on your controller, where they are, how big they are, and (for a few) what is their range.
-Here are all the object names and what you can do with them: [inputs](https://github.com/erkihindo/controller/wiki/inputs).
+Here are all the object names and what you can do with them: [inputs](https://github.com/erkihindo/controller/wiki/inputs).  
+
+## listener  
+You can define 1 listener, because you need to bind it to a RosTextView and I've created only one currently. If you want and you can, of course you can add more.
+Here are all the messages you can receive currently: [listener messages]()
