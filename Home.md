@@ -12,5 +12,6 @@ If it can`t find it on the SD-card then it opens one, which is here in the res/[
 ## Want to download/develop it?  
 
 If you want to develop something using my app, then follow the [Full install guide](https://github.com/erkihindo/controller/wiki/Full-installation-guide).  
-If you don`t know how to create custom messages, then I also made this [guide]()
+If you don`t know how to create custom message .jars, then I also made this [guide]().  
+
 Then get to know the [gui](https://github.com/erkihindo/controller/wiki/gui.txt-guide) and [classes](https://github.com/erkihindo/controller/wiki/Classes) structure.
