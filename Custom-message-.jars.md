@@ -9,7 +9,7 @@ Open CMakeLists and change 2 things:
 
 Then open Package.xml and replace PACKAGENAME with the FOLDER name. Now all that is left is to create the .jar. Go to the first FOLDER location.  
 > cd FOLDER  
-`The command `ls` shows `src`. ` 
+* The command `ls` shows `src`.   
 > catkin_make  
 
 The .jar will be created to the /devel/share/maven/org/ros/rosjava_messages/testmsg/0.0.0
