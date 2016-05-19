@@ -14,6 +14,6 @@ The command `ls` shows `src`.
 
 > catkin_make  
 
-The .jar will be created to the /devel/share/maven/org/ros/rosjava_messages/testmsg/0.0.0  
+The .jar will be created to the /devel/share/maven/org/ros/rosjava_messages/FOLDER/0.0.0  
 Then copy the .jar to your projects lib folder and import it by typing this to the build.gradle:  
-`compile files('libs/FOLDERNAME.jar')`
+`compile files('libs/FOLDER.jar')`
