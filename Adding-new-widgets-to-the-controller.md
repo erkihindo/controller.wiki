@@ -1,5 +1,5 @@
 # Let`s get started  
-In this example I will add a new button to the project and make a field for it in the InputManager class. The order of business is: new button -> listener for it -> variable for it -> getting it to the message creation.  
+In this example I will add a new button to the project and make a field for it in the InputManager class. The order of business is: new object-> listener for it -> variable for it -> getting it to the message creation.  
 https://developer.android.com/reference/android/widget/Button.html   
 
 1. Open Android Studio.  
