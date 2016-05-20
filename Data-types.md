@@ -11,8 +11,8 @@ The same applies for the right Joystick
 * rightJSy 
 * rightJSdistance 
 * rightJSangle 
-* rightYSxangle 
-* rightJSup 
+* rightYSxangle
+* rightJSup
 
 
 * enteredText - text from the EdiText view.
