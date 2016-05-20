@@ -1,5 +1,5 @@
 # Let`s get started  
-In this example I will add a new button to the project and make a field for it in the InputManager class.  
+In this example I will add a new button to the project and make a field for it in the InputManager class. The order of business is: new button -> listener for it -> variable for it -> getting it to the message creation.  
 https://developer.android.com/reference/android/widget/Button.html   
 
 1. Open Android Studio.  
@@ -13,7 +13,11 @@ https://developer.android.com/reference/android/widget/Button.html
         android:layout_margin="50dp"/>  
 
 5. Now that there is a new button you need a listener for it, which checks if the button has been pressed or not. To do that open for example [Controller](https://github.com/erkihindo/controller/blob/master/src/main/java/com/github/ros_java/android_ROS/controller/Controller.java).  
-6. Time to add some code. Below the line `Timer timer;` Add the line `public Button button2;`. Then in the `oneCreate(Bundle savedInstanceState) {` function, under the line `appsettings = new GuiReader(this);` add the line `defineButton2();`. It will turn red to show and error, press Alt+Enter to show solutions. It offers to create a method, and that is exactly what you want to choose.  
+6. Time to add some code. Below the line `Timer timer;` Add the line  
+`public Button button2;`  
+Then in the `oneCreate(Bundle savedInstanceState) {` function, under the line `appsettings = new GuiReader(this);` add the line  
+`defineButton2();`  
+ It will turn red to show and error, press Alt+Enter to show solutions. It offers to create a method, and that is exactly what you want to choose.  
 7. In the new void method, add the lines:  
 ` button2 = (Button) findViewById(R.id.button2);  `  
  `button2.setOnClickListener(new View.OnClickListener() {   `  
@@ -46,5 +50,5 @@ Now you can call it with your gui.txt file. Just write `data: NEWBUTTON`.
 
 
 The second way is forcing a message to use this boolean. This way it doesnt matter whats in your gui.txt  data line.  
-Open Publisherr and your messageCreation method. Let`s say you just want to send a boolean, more exactly the new button.  
+Open Publisherr and your messageCreation method. Let's say you just want to send a boolean, more exactly the new button.  
 Search the createBoolMessage method and change `msg.setData(InputManager.getBool(datas.get(0)));` to ` msg.setData(InputManager.button2Press);`. Now all you have to do is select the boolean msg type in gui: `msg_type: std_msgs/Bool` and it will be forced to send the button's boolean.
